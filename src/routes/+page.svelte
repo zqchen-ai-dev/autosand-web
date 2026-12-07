@@ -3,31 +3,32 @@
 </svelte:head>
 
 <div class="hero wrap">
-  <h1>AUTOSAND</h1>
+  <h1>Autonomous Structural Analysis &amp; Design</h1>
   <div class="rule"></div>
-  <p class="sub">Draft headline goes here — a short, clear statement of what AUTOSAND offers.</p>
+  <p class="sub">Consulting and technology services for civil structures and infrastructure, powered by foundation models, human-in-the-loop agentic workflows, and physics-based simulation.</p>
   <div class="cta-row">
-    <a class="primary" href="/contact/">Book a demo</a>
+    <a class="primary" href="/contact/">Talk to us</a>
     <a href="/platform/">See the platform</a>
   </div>
+  <img src="/hero-structure.svg" alt="Animated structural frame with flowing load paths and pulsing sensor nodes" style="width:100%; max-width:900px; margin:2.5rem auto 0; display:block;" />
 </div>
 
 <section class="alt">
   <div class="wrap">
-    <h2>Save Time. Reduce Errors. Move Faster.</h2>
-    <p class="lede">Three benefit claims up front. Replace with AUTOSAND's real benefits.</p>
+    <h2>Machine speed. Human-verified safety.</h2>
+    <p class="lede">Autonomy with verification: AI agents do the heavy lifting, deterministic simulation and code checks provide the ground truth, and licensed engineers review and sign off.</p>
     <div class="cards">
       <div class="card">
-        <h3>Benefit One</h3>
-        <p>Draft copy: the first reason a customer chooses AUTOSAND, in one or two sentences.</p>
+        <h3>Faster design cycles</h3>
+        <p>Agents and simulation explore and check far more options than manual workflows allow.</p>
       </div>
       <div class="card">
-        <h3>Benefit Two</h3>
-        <p>Draft copy: the second reason — speed, accuracy, cost, or reach.</p>
+        <h3>Verified, code-compliant results</h3>
+        <p>Every AI output is checked against physics, codes, and standards — and reviewed by engineers before it counts.</p>
       </div>
       <div class="card">
-        <h3>Benefit Three</h3>
-        <p>Draft copy: the third reason, ideally the one competitors can't match.</p>
+        <h3>One digital thread, whole lifecycle</h3>
+        <p>Design, construction, and operation connected, so knowledge carries from first sketch to decades of service.</p>
       </div>
     </div>
   </div>
@@ -36,22 +37,22 @@
 <section>
   <div class="wrap">
     <h2>How it works</h2>
-    <p class="lede">A three-step strip, from first step to result.</p>
+    <p class="lede">Three steps, from raw project knowledge to a verified, deliverable design.</p>
     <div class="steps">
       <div class="step">
         <div class="n">1</div>
-        <h3>Step One</h3>
-        <p>Draft copy: what the customer does first.</p>
+        <h3>Digitize</h3>
+        <p>Drawings, codes, calculations, and project knowledge are turned into machine-usable form — the foundation everything else builds on.</p>
       </div>
       <div class="step">
         <div class="n">2</div>
-        <h3>Step Two</h3>
-        <p>Draft copy: what AUTOSAND does with it.</p>
+        <h3>Generate &amp; simulate</h3>
+        <p>Foundation models and agent workflows produce design options and test them against physics-based simulation and code requirements.</p>
       </div>
       <div class="step">
         <div class="n">3</div>
-        <h3>Step Three</h3>
-        <p>Draft copy: the result the customer gets.</p>
+        <h3>Verify &amp; deliver</h3>
+        <p>Engineers review, refine, and approve. Every decision feeds back, so the system gets smarter with each project.</p>
       </div>
     </div>
   </div>
@@ -60,19 +61,23 @@
 <section class="alt">
   <div class="wrap">
     <h2>Built for every side of the table</h2>
-    <p class="lede">One section per audience, each with its own angle.</p>
+    <p class="lede">One practice, four audiences — each with its own angle on autonomous structural engineering.</p>
     <div class="cards">
       <div class="card">
-        <h3>Audience One</h3>
-        <p>Draft copy: who they are and what AUTOSAND does for them.</p>
+        <h3>Structural design firms</h3>
+        <p>More throughput and broader design exploration, without lowering the standard of care.</p>
       </div>
       <div class="card">
-        <h3>Audience Two</h3>
-        <p>Draft copy: the second audience and its angle.</p>
+        <h3>Infrastructure owners &amp; operators</h3>
+        <p>Lifecycle intelligence for bridges, buildings, and facilities: safer operation, earlier warnings, better decisions.</p>
       </div>
       <div class="card">
-        <h3>Audience Three</h3>
-        <p>Draft copy: the third audience and its angle.</p>
+        <h3>Contractors &amp; builders</h3>
+        <p>Designs that arrive construction-aware, and models that stay useful on site.</p>
+      </div>
+      <div class="card">
+        <h3>Public agencies</h3>
+        <p>Transparent, auditable, code-referenced results for public infrastructure.</p>
       </div>
     </div>
   </div>
@@ -80,8 +85,8 @@
 
 <section>
   <div class="wrap" style="text-align:center">
-    <h2>Ready to get started?</h2>
-    <p class="lede">A closing call to action.</p>
+    <h2>Bring autonomy to your next structure.</h2>
+    <p class="lede">Design. Build. Operate. Autonomously — with engineers in command.</p>
     <div class="cta-row">
       <a class="primary" href="/contact/">Talk to us</a>
     </div>
