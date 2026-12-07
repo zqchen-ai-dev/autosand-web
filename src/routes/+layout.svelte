@@ -9,9 +9,8 @@
     <nav class="main">
       <a href="/about/">About</a>
       <a href="/services/">Services</a>
-      <a href="/solutions/">Solutions</a>
       <a href="/platform/">Platform</a>
-      <a href="/pricing/">Pricing</a>
+      <a href="/blog/">Blog</a>
       <a href="/contact/">Contact</a>
     </nav>
   </div>
