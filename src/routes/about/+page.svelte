@@ -43,6 +43,10 @@
         <h3>Structural engineering depth</h3>
         <p>The practice is anchored in structural engineering first; the AI is built on top of real engineering judgment.</p>
       </div>
+      <div class="card">
+        <h3>Enterprise SI, secured</h3>
+        <p>Enterprise engagements run inside your boundary: secured internal knowledge curation, and SI workflows on private or local foundation models and agents.</p>
+      </div>
     </div>
   </div>
 </section>

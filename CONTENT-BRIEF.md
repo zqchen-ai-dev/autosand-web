@@ -52,13 +52,14 @@ Alternatives:
 5. **AI integration, not replacement** — These capabilities plug into the tools and workflows firms already use; the goal is leverage for engineers, not their removal.
 6. **Full-lifecycle coverage** — Design, construction, and operation in one connected thread, including digital twins for in-service structures.
 7. **Structural engineering depth** — The practice is anchored in structural engineering first; the AI is built on top of real engineering judgment.
+8. **Enterprise SI, secured** — Enterprise engagements run inside the client's boundary: secured internal engineering knowledge curation, and SI workflows on private or local foundation models and agents.
 
 ## Other pages (draft lines)
 
 - **About** — AUTOSAND is a consulting and technology practice built around one idea: civil structures should be designed, built, and operated with the same intelligence we now expect everywhere else. We combine deep structural engineering with foundation models, agentic workflows, and simulation to make that practical — safely, transparently, and under engineer control.
-- **Services** — (1) Autonomous structural design services; (2) AI integration for engineering firms and owners; (3) Engineering knowledge digitalization; (4) Simulation & digital twin development; (5) Agentic workflow design and deployment; (6) Consulting on integrated design–construction–operation.
+- **Services** — (1) Autonomous structural design services; (2) AI integration for engineering firms and owners; (3) Engineering knowledge digitalization; (4) Simulation & digital twin development; (5) Agentic workflow design and deployment; (6) Consulting on integrated design–construction–operation; (7) Workshops, onsite or online; (8) Short courses; (9) Forward development of customized workflows. Plus an **Enterprise SI solutions** section: secured internal engineering knowledge curation, and SI workflows with private or local foundation models and agents as the platform.
 - **Platform** — The AUTOSAND platform connects foundation models, agent workflows, knowledge bases, and simulation engines into one environment for autonomous structural analysis and design — with engineers in the loop at every decision that matters.
-- **Contact** — TBD: email address and/or form (your call).
+- **Contact** — contact@autosand.com (Namecheap forwarding to ZhiQiang's Gmail, set up Dec 7, 2026); a form may come later.
 
 ## Blog
 

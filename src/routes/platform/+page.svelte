@@ -29,6 +29,10 @@
         <h3>Simulation engines</h3>
         <p>Finite-element and physics-based simulation verify every option before an engineer ever sees it.</p>
       </div>
+      <div class="card">
+        <h3>Private &amp; local deployment</h3>
+        <p>Foundation models and agents can run privately or locally, inside your security boundary — secured knowledge in, verified engineering out.</p>
+      </div>
     </div>
   </div>
 </section>

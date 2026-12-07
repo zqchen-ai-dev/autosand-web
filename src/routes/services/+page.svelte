@@ -8,6 +8,23 @@
   <p>Consulting and services for the integrated, autonomous design, operation, and construction of civil structures and infrastructure — structural engineering at the core, AI agents doing the heavy lifting, engineers in command of every consequential decision.</p>
 </div>
 
+<section>
+  <div class="wrap">
+    <h2>Enterprise Structural Intelligence (SI) solutions</h2>
+    <p class="lede">For organizations that need the capability inside their own walls, we consult on enterprise SI solutions — secured, private, and built on your infrastructure.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Secured internal knowledge curation</h3>
+        <p>Your standards, drawings, calculations, and project history curated into a secured internal knowledge base — searchable and machine-usable, and never outside your boundary.</p>
+      </div>
+      <div class="card">
+        <h3>Private &amp; local foundation models</h3>
+        <p>SI workflows run on private or locally hosted foundation models and agents. The platform comes to your infrastructure — not the other way around.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="alt">
   <div class="wrap">
     <div class="cards">
@@ -34,6 +51,18 @@
       <div class="card">
         <h3>Integrated design–construction–operation consulting</h3>
         <p>One digital thread across the whole lifecycle, so knowledge carries from first sketch through construction and into decades of service.</p>
+      </div>
+      <div class="card">
+        <h3>Workshops — onsite or online</h3>
+        <p>Hands-on working sessions for your team: where autonomy helps, how the workflows run, and what your engineers keep control of.</p>
+      </div>
+      <div class="card">
+        <h3>Short courses</h3>
+        <p>Focused training on Structural Intelligence and AI for practicing engineers — foundation models, agentic workflows, and verification, taught in engineering terms.</p>
+      </div>
+      <div class="card">
+        <h3>Custom workflow development</h3>
+        <p>Forward development of customized SI workflows: we build alongside your team, on your projects, until the workflow is yours.</p>
       </div>
     </div>
   </div>
