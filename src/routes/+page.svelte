@@ -5,7 +5,7 @@
 <div class="hero wrap">
   <h1>AUTOSAND</h1>
   <div class="rule"></div>
-  <p class="sub">Draft headline goes here — a short, clear statement of what AUTOSAND offers, in the style of “Plan Reviews. Reimagined.”</p>
+  <p class="sub">Draft headline goes here — a short, clear statement of what AUTOSAND offers.</p>
   <div class="cta-row">
     <a class="primary" href="/contact/">Book a demo</a>
     <a href="/platform/">See the platform</a>
@@ -15,7 +15,7 @@
 <section class="alt">
   <div class="wrap">
     <h2>Save Time. Reduce Errors. Move Faster.</h2>
-    <p class="lede">Three benefit claims up front — the pattern 2build.ai leads with. Replace with AUTOSAND's real benefits.</p>
+    <p class="lede">Three benefit claims up front. Replace with AUTOSAND's real benefits.</p>
     <div class="cards">
       <div class="card">
         <h3>Benefit One</h3>
@@ -60,7 +60,7 @@
 <section class="alt">
   <div class="wrap">
     <h2>Built for every side of the table</h2>
-    <p class="lede">One section per audience, each with its own angle — the pattern 2build.ai uses for municipalities, engineers, and contractors.</p>
+    <p class="lede">One section per audience, each with its own angle.</p>
     <div class="cards">
       <div class="card">
         <h3>Audience One</h3>
@@ -81,7 +81,7 @@
 <section>
   <div class="wrap" style="text-align:center">
     <h2>Ready to get started?</h2>
-    <p class="lede">A closing call to action, like 2build.ai's “Ready to modernize plan review?”</p>
+    <p class="lede">A closing call to action.</p>
     <div class="cta-row">
       <a class="primary" href="/contact/">Talk to us</a>
     </div>

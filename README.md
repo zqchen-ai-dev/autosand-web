@@ -38,4 +38,4 @@ First-time server setup (done Dec 6, 2026):
 git clone https://github.com/zqchen-ai-dev/autosand-web.git ~/autosand-web
 ```
 
-Pages: Home, About, Services, Solutions, Platform, Features, Pricing, Contact, Support, Terms, Privacy. Copy is draft placeholder in the 2build.ai content style; replace with real AUTOSAND copy.
+Pages: Home, About, Services, Solutions, Platform, Features, Pricing, Contact, Support, Terms, Privacy. Copy is draft placeholder; replace with real AUTOSAND copy.
