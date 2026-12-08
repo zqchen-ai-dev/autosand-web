@@ -7,7 +7,7 @@
   <div class="rule" style="margin:1rem 0"></div>
   <p><strong>AUTOSAND — AUTonomous Structural ANalysis and Design.</strong></p>
   <p>AUTOSAND is a consulting and technology practice built around one idea: civil structures should be designed, built, and operated with the same intelligence we now expect everywhere else. We combine deep structural engineering with foundation models, agentic workflows, and simulation to make that practical — safely, transparently, and under engineer control.</p>
-  <p>We consult and deliver services for the integrated, autonomous design, operation, and construction of civil structures and infrastructure, with structural engineering at the core. Our focus is advanced Structural Intelligence (SI) and AI technologies — foundation models, human-in-the-loop agentic workflows, engineering knowledge digitalization, engineering simulations, and AI integration.</p>
+  <p>We consult and deliver services for the integrated, autonomous design, operation, and construction of civil structures and infrastructure, with structural engineering at the core. Our focus is advanced Superintelligence (SI) and AI technologies — foundation models, human-in-the-loop agentic workflows, engineering knowledge digitalization, engineering simulations, and AI integration.</p>
   <p>What a customer gets that they can't get elsewhere: autonomy with verification. AI agents do the heavy lifting — generating, analyzing, and checking design options — while deterministic simulation and code checks provide the ground truth, and licensed engineers review and sign off. Machine speed, without giving up engineering accountability.</p>
 </div>
 
@@ -17,7 +17,7 @@
     <div class="cards">
       <div class="card">
         <h3>Foundation models for engineering</h3>
-        <p>Large models adapted to structural engineering: codes, drawings, calculations, and practice — not generic chatbots.</p>
+        <p>Large models adapted to structural engineering: codes, drawings, calculations, and practice — not generic chatbots. Model-agnostic by design, we ride the frontier: as AI models advance, AUTOSAND adopts the most capable ones.</p>
       </div>
       <div class="card">
         <h3>Human-in-the-loop agentic workflows</h3>
@@ -36,8 +36,8 @@
         <p>These capabilities plug into the tools and workflows firms already use; the goal is leverage for engineers, not their removal.</p>
       </div>
       <div class="card">
-        <h3>Full-lifecycle coverage</h3>
-        <p>Design, construction, and operation in one connected thread, including digital twins for in-service structures.</p>
+        <h3>Full-lifecycle consulting</h3>
+        <p>Consulting across design, construction, and operation in one connected thread, including digital twins for in-service structures — while the technical platform focuses on design.</p>
       </div>
       <div class="card">
         <h3>Structural engineering depth</h3>

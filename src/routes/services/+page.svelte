@@ -10,7 +10,7 @@
 
 <section>
   <div class="wrap">
-    <h2>Enterprise Structural Intelligence (SI) solutions</h2>
+    <h2>Enterprise Superintelligence (SI) solutions</h2>
     <p class="lede">For organizations that need the capability inside their own walls, we consult on enterprise SI solutions — secured, private, and built on your infrastructure.</p>
     <div class="cards">
       <div class="card">
@@ -58,7 +58,7 @@
       </div>
       <div class="card">
         <h3>Short courses</h3>
-        <p>Focused training on Structural Intelligence and AI for practicing engineers — foundation models, agentic workflows, and verification, taught in engineering terms.</p>
+        <p>Focused training on Superintelligence (SI) and AI for practicing engineers — foundation models, agentic workflows, and verification, taught in engineering terms.</p>
       </div>
       <div class="card">
         <h3>Custom workflow development</h3>

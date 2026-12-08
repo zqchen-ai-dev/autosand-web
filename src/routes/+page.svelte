@@ -27,8 +27,8 @@
         <p>Every AI output is checked against physics, codes, and standards — and reviewed by engineers before it counts.</p>
       </div>
       <div class="card">
-        <h3>One digital thread, whole lifecycle</h3>
-        <p>Design, construction, and operation connected, so knowledge carries from first sketch to decades of service.</p>
+        <h3>Whole-lifecycle consulting</h3>
+        <p>Our services span design, construction, and operation — while the technical platform concentrates on design: analysis, design, and verification.</p>
       </div>
     </div>
   </div>
